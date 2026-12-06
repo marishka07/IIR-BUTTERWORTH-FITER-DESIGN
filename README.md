@@ -434,3 +434,4 @@ xgrid();
 <img width="1917" height="1007" alt="image" src="https://github.com/user-attachments/assets/98bffe9f-53b0-46ac-b7ee-9d75c5622f1b" />
 
 ## RESULT: 
+Thus , the program was run successfully for the butterworth filter design
